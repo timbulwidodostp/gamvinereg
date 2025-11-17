@@ -1,6 +1,8 @@
 # gamvinereg
 D-Vine GAM Copula based Quantile Regression Use gamvinereg With (In) R Software
 
+https://www.youtube.com/watch?v=MBcGtpXhHg8
+
 Olah Data Semarang
 
 WA : +6285227746673 (085227746673)
